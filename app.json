@@ -28,6 +28,12 @@
       "expo-status-bar",
       "expo-font",
       "expo-splash-screen"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "83f5938f-e61e-4de3-9906-2028a2ad025b"
+      }
+    },
+    "owner": "kennedybanda.info"
   }
 }
